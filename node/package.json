@@ -1,0 +1,1 @@
+{"description":"Low-variance crypto race bot for predicted-crypto-race-01 on predicted.gg","engines":{"node":">=22"},"name":"northstar-crypto-momentum-ii","private":true,"scripts":{"bind":"node bind.mjs","build":"node bot.mjs build","flatten":"node bot.mjs flatten","profile":"node profile.mjs","status":"node bot.mjs status"},"type":"module","version":"1.0.0"}
